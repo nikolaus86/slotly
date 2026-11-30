@@ -1,0 +1,27 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Tenant {
+  id       Int       @id @default(autoincrement())
+  name     String
+  token    String    @unique
+  plan     String
+  limit    Int
+  bookings Booking[]
+}
+
+model Booking {
+  id           Int    @id @default(autoincrement())
+  tenantId     Int
+  customerName String
+  service      String
+  date         String
+  status       String @default("Confirmed")
+  tenant       Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+}
