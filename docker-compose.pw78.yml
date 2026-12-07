@@ -1,0 +1,6 @@
+# Optional port mapping for the PW7–8 split-process demonstration.
+# PostgreSQL data stays in the project-scoped slotly-data Docker volume.
+services:
+  db:
+    ports:
+      - "127.0.0.1:55432:5432"

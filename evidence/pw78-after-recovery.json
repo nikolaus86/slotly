@@ -1,0 +1,127 @@
+{
+  "action": "verify-recovered",
+  "readStartedAtUtc": "2026-12-07T21:02:54.867Z",
+  "readAndWriteVerifiedAtUtc": "2026-12-07T21:02:55.888Z",
+  "listStatus": 200,
+  "countBeforeNewRecord": 5,
+  "originals": [
+    {
+      "id": 1,
+      "tenantId": 2,
+      "customerName": "PW78 original 01",
+      "service": "Consultation",
+      "date": "2027-01-15",
+      "status": "Confirmed"
+    },
+    {
+      "id": 2,
+      "tenantId": 2,
+      "customerName": "PW78 original 02",
+      "service": "Consultation",
+      "date": "2027-01-15",
+      "status": "Confirmed"
+    },
+    {
+      "id": 3,
+      "tenantId": 2,
+      "customerName": "PW78 original 03",
+      "service": "Consultation",
+      "date": "2027-01-15",
+      "status": "Confirmed"
+    },
+    {
+      "id": 4,
+      "tenantId": 2,
+      "customerName": "PW78 original 04",
+      "service": "Consultation",
+      "date": "2027-01-15",
+      "status": "Confirmed"
+    },
+    {
+      "id": 5,
+      "tenantId": 2,
+      "customerName": "PW78 original 05",
+      "service": "Consultation",
+      "date": "2027-01-15",
+      "status": "Confirmed"
+    }
+  ],
+  "individualReads": [
+    {
+      "status": 200,
+      "record": {
+        "id": 1,
+        "tenantId": 2,
+        "customerName": "PW78 original 01",
+        "service": "Consultation",
+        "date": "2027-01-15",
+        "status": "Confirmed"
+      }
+    },
+    {
+      "status": 200,
+      "record": {
+        "id": 2,
+        "tenantId": 2,
+        "customerName": "PW78 original 02",
+        "service": "Consultation",
+        "date": "2027-01-15",
+        "status": "Confirmed"
+      }
+    },
+    {
+      "status": 200,
+      "record": {
+        "id": 3,
+        "tenantId": 2,
+        "customerName": "PW78 original 03",
+        "service": "Consultation",
+        "date": "2027-01-15",
+        "status": "Confirmed"
+      }
+    },
+    {
+      "status": 200,
+      "record": {
+        "id": 4,
+        "tenantId": 2,
+        "customerName": "PW78 original 04",
+        "service": "Consultation",
+        "date": "2027-01-15",
+        "status": "Confirmed"
+      }
+    },
+    {
+      "status": 200,
+      "record": {
+        "id": 5,
+        "tenantId": 2,
+        "customerName": "PW78 original 05",
+        "service": "Consultation",
+        "date": "2027-01-15",
+        "status": "Confirmed"
+      }
+    }
+  ],
+  "postBackupRecordsAbsent": true,
+  "newRecord": {
+    "createStatus": 201,
+    "record": {
+      "id": 6,
+      "tenantId": 2,
+      "customerName": "PW78 recovered write check",
+      "service": "Consultation",
+      "date": "2027-01-15",
+      "status": "Confirmed"
+    },
+    "readStatus": 200,
+    "readBack": {
+      "id": 6,
+      "tenantId": 2,
+      "customerName": "PW78 recovered write check",
+      "service": "Consultation",
+      "date": "2027-01-15",
+      "status": "Confirmed"
+    }
+  }
+}
