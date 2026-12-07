@@ -1,6 +1,12 @@
 {
-  "failureStartedAtUtc": "2026-12-07T21:02:22.8822987+00:00",
-  "snapshotStartedAtUtc": "2026-12-07T21:01:51Z",
-  "failureSimulation": "Switched API to a newly initialized empty Compose volume",
-  "failureProject": "slotly-pw78-failure-20261208"
+  "snapshotStartedAtUtc": "2026-12-07T21:45:31Z",
+  "fiveRecordsCreatedAtUtc": "2026-12-07T21:45:20.230Z",
+  "twoPostBackupRecordsCreatedAtUtc": "2026-12-07T21:45:35.600Z",
+  "failureStartedAtUtc": "2026-12-07T21:46:33.629Z",
+  "emptyStoreVerifiedAtUtc": "2026-12-07T21:47:02.702Z",
+  "recoveredReadWriteVerifiedAtUtc": "2026-12-07T21:47:57.057Z",
+  "failureSimulation": "Stopped the working database and switched to a newly initialized empty Compose volume",
+  "workingProject": "slotly-pw78-final-20261208",
+  "recoveryProject": "slotly-pw78-final-recovery-20261208",
+  "backupStorage": "Host repository evidence/pw78-backup.dump"
 }

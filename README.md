@@ -95,9 +95,9 @@ A PostgreSQL transaction with a row lock serializes booking creation per tenant.
 
 ## 8. Practical Works 7–8: backup and recovery
 
-The experiment, measured results and evidence are in [docs/pw78-report.md](docs/pw78-report.md). The PostgreSQL database is the booking data store; no separate file store is used. `scripts/pw78-backup.sh` creates a custom-format `pg_dump` on the host under `evidence/`, outside the Docker volume. `scripts/pw78-restore.sh` restores that file into the database of the selected Compose project. The scripts use `docker-compose.pw78.yml` to expose only the test PostgreSQL port on localhost.
+The detailed English lab-by-lab report, timing calculations, API evidence and screenshots are in [docs/pw78-report.md](docs/pw78-report.md). The screenshots show seven bookings before failure, the empty store during the failure simulation, the five original bookings after recovery, and the recovered app after accepting a new record. The PostgreSQL database is the booking data store; no separate file store is used. `scripts/pw78-backup.sh` creates a custom-format `pg_dump` on the host under `evidence/`, outside the Docker volume. `scripts/pw78-restore.sh` restores that file into the database of the selected Compose project. The scripts use `docker-compose.pw78.yml` to expose only the test PostgreSQL port on localhost.
 
-The recorded run used Compose project `slotly-pw78-20261207`, port 55432 for PostgreSQL and port 3107 for the local Next.js process. This split-process setup was used because `npm ci` did not finish in the app image build in this environment; the database volume, failure simulation and restored database were all Docker resources. Use a fresh project name for each rerun so its volume is isolated.
+The recorded run used working Compose project `slotly-pw78-final-20261208` and recovery project `slotly-pw78-final-recovery-20261208`, port 55432 for PostgreSQL and port 3107 for the local Next.js process. This split-process setup was used because `npm ci` did not finish in the app image build in this environment; the database volume, failure simulation and restored database were all Docker resources. Use a fresh project name for each rerun so its volume is isolated.
 
 ```bash
 export COMPOSE_PROJECT_NAME=slotly-pw78-demo

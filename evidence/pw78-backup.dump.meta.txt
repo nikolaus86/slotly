@@ -1,5 +1,5 @@
-snapshot_started_at_utc=2026-12-07T21:01:51Z
-snapshot_finished_at_utc=2026-12-07T21:01:51Z
-compose_project=slotly-pw78-20261207
+snapshot_started_at_utc=2026-12-07T21:45:31Z
+snapshot_finished_at_utc=2026-12-07T21:45:31Z
+compose_project=slotly-pw78-final-20261208
 database=slotly
-sha256=9fd48d171b71aec16bac624ebd703cc905a01240faf9b8dd770cd8c36472ae36
+sha256=97a79c3a3017fc12a059ff999166d687535959cd30c36fc472ab0cace16f6fcb
